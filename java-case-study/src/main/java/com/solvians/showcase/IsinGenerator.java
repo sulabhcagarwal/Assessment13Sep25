@@ -33,6 +33,6 @@ public class IsinGenerator {
         for(int i=0;i<multiplyOdds.toString().length();i++) {
             total = total + (Character.getNumericValue(multiplyOdds.charAt(i)));
         }
-        return 10 - (total%10);
+        return (total%10) == 0 ? 0 : 10 - (total%10);
     }
 }
